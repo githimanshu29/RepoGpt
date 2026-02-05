@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Vector DB
+vector_db/
+
+# Repos pulled dynamically
+repos/
+
+# OS
+.DS_Store
+Thumbs.db
